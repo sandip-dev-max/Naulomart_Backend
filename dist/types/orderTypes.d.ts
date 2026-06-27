@@ -1,0 +1,53 @@
+export interface OrderData {
+    phoneNumber: string;
+    shippingAddress: string;
+    totalAmount: number;
+    paymentDetails: {
+        paymentMethod: PaymentMethod;
+        paymentStatus?: PaymentStatus;
+        pidx?: string;
+    };
+    items: OrderDetails[];
+}
+export interface OrderDetails {
+    quantity: number;
+    productId: number;
+    bestDealsId?: number | null;
+}
+export declare enum PaymentMethod {
+    Cod = "cod",
+    Khalti = "khalti"
+}
+export declare enum PaymentStatus {
+    Paid = "paid",
+    Unpaid = "unpaid"
+}
+export interface KhaltiResponse {
+    pidx: string;
+    payment_url: string;
+    expires_at: Date | string;
+    expires_in: number;
+    user_fee: number;
+}
+export interface TransactionVerificationResponse {
+    pidx: string;
+    total_amount: number;
+    status: TransactionStatus;
+    transaction_id: string;
+    fee: number;
+    refunded: boolean;
+}
+export declare enum TransactionStatus {
+    Completed = "Completed",
+    Refunded = "Refunded",
+    Pending = "Pending",
+    Initiated = "Initiated"
+}
+export declare enum OrderStatus {
+    Pending = "pending",
+    Cancelled = "cancelled",
+    Ontheway = "ontheway",
+    Delivered = "delivered",
+    Preparation = "preparation"
+}
+//# sourceMappingURL=orderTypes.d.ts.map

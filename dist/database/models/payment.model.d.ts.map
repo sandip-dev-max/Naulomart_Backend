@@ -1,0 +1,1 @@
+{"version":3,"file":"payment.model.d.ts","sourceRoot":"","sources":["../../../src/database/models/payment.model.ts"],"names":[],"mappings":"AAAA,OAAO,EAAiB,KAAK,EAAY,MAAM,sBAAsB,CAAC;AAEtE,cAKM,OAAQ,SAAQ,KAAK;IAMjB,EAAE,EAAE,MAAM,CAAC;IAMX,aAAa,EAAE,MAAM,CAAC;IAMtB,aAAa,EAAE,MAAM,CAAC;IAMtB,IAAI,EAAE,MAAM,GAAG,IAAI,CAAC;CAC7B;AAED,eAAe,OAAO,CAAC"}

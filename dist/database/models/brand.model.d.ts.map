@@ -1,0 +1,1 @@
+{"version":3,"file":"brand.model.d.ts","sourceRoot":"","sources":["../../../src/database/models/brand.model.ts"],"names":[],"mappings":"AAAA,OAAO,EAAiB,KAAK,EAAqB,MAAM,sBAAsB,CAAC;AAC/E,OAAO,OAAO,MAAM,kBAAkB,CAAC;AAEvC,cAIM,KAAM,SAAQ,KAAK;IAMf,EAAE,EAAE,MAAM,CAAC;IAOX,SAAS,EAAE,MAAM,CAAC;IAMlB,UAAU,CAAC,EAAE,MAAM,CAAC;IAGpB,QAAQ,EAAE,OAAO,EAAE,CAAC;CAC7B;AAED,eAAe,KAAK,CAAC"}
